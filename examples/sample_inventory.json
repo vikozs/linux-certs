@@ -1,0 +1,147 @@
+{
+  "schema": "linux-certs.inventory",
+  "schema_version": "1.0",
+  "generated": "2026-07-31T17:42:52+00:00",
+  "generator": {
+    "tool": "linux-certs",
+    "version": "1.0.0",
+    "build": "2026-07-31.initial"
+  },
+  "options": {
+    "warn_days": 30
+  },
+  "summary": {
+    "hosts_total": 3,
+    "hosts_reachable": 2,
+    "hosts_failed": 1,
+    "certs_total": 4,
+    "certs_expired": 1,
+    "certs_expiring": 1,
+    "certs_weak": 1
+  },
+  "hosts": [
+    {
+      "host": "web01.zav-mb.loc",
+      "hostname": "vm",
+      "reachable": true,
+      "error": null,
+      "facts": {
+        "hostname": "vm",
+        "distro": "Ubuntu 24.04.4 LTS",
+        "openssl": "1"
+      },
+      "certs": [
+        {
+          "source": "file",
+          "path": "/etc/pki/tls/certs/old.pem",
+          "subject": "CN = expired.zav-mb.loc",
+          "cn": "expired.zav-mb.loc",
+          "issuer": "CN = expired.zav-mb.loc",
+          "issuer_cn": "expired.zav-mb.loc",
+          "serial": "601283CF93520295551CDF63B46BFFDFF0AD7116",
+          "keyalg": "rsaEncryption",
+          "keybits": 2048,
+          "sigalg": "sha256WithRSAEncryption",
+          "not_before": "2025-07-26T17:40:54+00:00",
+          "not_after": "2026-07-26T17:40:54+00:00",
+          "days_left": -6,
+          "status": "expired",
+          "weak": []
+        },
+        {
+          "source": "file",
+          "path": "/etc/nginx/server.crt",
+          "subject": "CN = expiring.zav-mb.loc",
+          "cn": "expiring.zav-mb.loc",
+          "issuer": "CN = expiring.zav-mb.loc",
+          "issuer_cn": "expiring.zav-mb.loc",
+          "serial": "11DFC12CA7BF7F19CF89379D24630A77EC9C9C32",
+          "keyalg": "rsaEncryption",
+          "keybits": 2048,
+          "sigalg": "sha256WithRSAEncryption",
+          "not_before": "2026-04-22T17:40:54+00:00",
+          "not_after": "2026-08-12T17:40:54+00:00",
+          "days_left": 11,
+          "status": "expiring",
+          "weak": []
+        },
+        {
+          "source": "file",
+          "path": "/etc/pki/tls/certs/weak.crt",
+          "subject": "CN = weak.zav-mb.loc",
+          "cn": "weak.zav-mb.loc",
+          "issuer": "CN = weak.zav-mb.loc",
+          "issuer_cn": "weak.zav-mb.loc",
+          "serial": "3E9B87CBE5C777033632085D4CDC6BDAA44CC368",
+          "keyalg": "rsaEncryption",
+          "keybits": 1024,
+          "sigalg": "sha256WithRSAEncryption",
+          "not_before": "2026-07-21T17:41:47+00:00",
+          "not_after": "2027-02-16T17:41:47+00:00",
+          "days_left": 199,
+          "status": "valid",
+          "weak": [
+            "RSA key 1024 bit (<2048)"
+          ]
+        },
+        {
+          "source": "file",
+          "path": "/etc/pki/tls/certs/good.crt",
+          "subject": "CN = good.zav-mb.loc",
+          "cn": "good.zav-mb.loc",
+          "issuer": "CN = good.zav-mb.loc",
+          "issuer_cn": "good.zav-mb.loc",
+          "serial": "781D1B52B156905EA65A286680AC245F7818935A",
+          "keyalg": "rsaEncryption",
+          "keybits": 2048,
+          "sigalg": "sha256WithRSAEncryption",
+          "not_before": "2026-07-01T17:40:54+00:00",
+          "not_after": "2027-09-04T17:40:54+00:00",
+          "days_left": 399,
+          "status": "valid",
+          "weak": []
+        }
+      ],
+      "counts": {
+        "total": 4,
+        "expired": 1,
+        "expiring": 1,
+        "weak": 1
+      }
+    },
+    {
+      "host": "db01.zav-mb.loc",
+      "hostname": "db01.zav-mb.loc",
+      "reachable": true,
+      "error": null,
+      "facts": {
+        "hostname": "db01.zav-mb.loc",
+        "distro": "Red Hat Enterprise Linux 9.4 (Plow)",
+        "openssl": "1"
+      },
+      "certs": [],
+      "counts": {
+        "total": 0,
+        "expired": 0,
+        "expiring": 0,
+        "weak": 0
+      }
+    },
+    {
+      "host": "app02.zav-mb.loc",
+      "reachable": false,
+      "error": "Connection timed out",
+      "facts": {},
+      "certs": [],
+      "counts": {
+        "total": 0,
+        "expired": 0,
+        "expiring": 0,
+        "weak": 0
+      }
+    }
+  ],
+  "notes": [
+    "fixture fleet: one host with an expired + expiring + weak cert, one clean, one down"
+  ]
+}

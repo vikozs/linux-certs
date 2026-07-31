@@ -1,0 +1,19 @@
+# Security
+
+## Reporting
+
+Report vulnerabilities privately through GitHub Security Advisories on this
+repository. Please do not disclose details publicly until a fix is released.
+
+## Handling of credentials and run artifacts
+
+- SSH and sudo passwords are passed over stdin or the `SSHPASS` environment
+  variable, never as command-line arguments.
+- The scan is read-only. It runs openssl on the target to read certificate
+  metadata and never writes to a host. Sudo is used only to read root-owned
+  cert paths.
+- Port probing, when enabled, connects to 127.0.0.1 only.
+- The inventory and report enumerate your certificates and their locations.
+  They are gitignored. Do not commit them.
+- Values written into the Excel report are neutralised against spreadsheet
+  formula injection.

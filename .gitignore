@@ -1,0 +1,17 @@
+# Run artifacts. These enumerate your certs and where they live; keep them out
+# of version control.
+cert_inventory.json
+*inventory*.json
+!examples/sample_inventory.json
+cert_report.xlsx
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
