@@ -21,7 +21,7 @@
   },
   "hosts": [
     {
-      "host": "web01.zav-mb.loc",
+      "host": "web01.hostname.loc",
       "hostname": "vm",
       "reachable": true,
       "error": null,
@@ -34,10 +34,10 @@
         {
           "source": "file",
           "path": "/etc/pki/tls/certs/old.pem",
-          "subject": "CN = expired.zav-mb.loc",
-          "cn": "expired.zav-mb.loc",
-          "issuer": "CN = expired.zav-mb.loc",
-          "issuer_cn": "expired.zav-mb.loc",
+          "subject": "CN = expired.hostname.loc",
+          "cn": "expired.hostname.loc",
+          "issuer": "CN = expired.hostname.loc",
+          "issuer_cn": "expired.hostname.loc",
           "serial": "601283CF93520295551CDF63B46BFFDFF0AD7116",
           "keyalg": "rsaEncryption",
           "keybits": 2048,
@@ -51,10 +51,10 @@
         {
           "source": "file",
           "path": "/etc/nginx/server.crt",
-          "subject": "CN = expiring.zav-mb.loc",
-          "cn": "expiring.zav-mb.loc",
-          "issuer": "CN = expiring.zav-mb.loc",
-          "issuer_cn": "expiring.zav-mb.loc",
+          "subject": "CN = expiring.hostname.loc",
+          "cn": "expiring.hostname.loc",
+          "issuer": "CN = expiring.hostname.loc",
+          "issuer_cn": "expiring.hostname.loc",
           "serial": "11DFC12CA7BF7F19CF89379D24630A77EC9C9C32",
           "keyalg": "rsaEncryption",
           "keybits": 2048,
@@ -68,10 +68,10 @@
         {
           "source": "file",
           "path": "/etc/pki/tls/certs/weak.crt",
-          "subject": "CN = weak.zav-mb.loc",
-          "cn": "weak.zav-mb.loc",
-          "issuer": "CN = weak.zav-mb.loc",
-          "issuer_cn": "weak.zav-mb.loc",
+          "subject": "CN = weak.hostname.loc",
+          "cn": "weak.hostname.loc",
+          "issuer": "CN = weak.hostname.loc",
+          "issuer_cn": "weak.hostname.loc",
           "serial": "3E9B87CBE5C777033632085D4CDC6BDAA44CC368",
           "keyalg": "rsaEncryption",
           "keybits": 1024,
@@ -87,10 +87,10 @@
         {
           "source": "file",
           "path": "/etc/pki/tls/certs/good.crt",
-          "subject": "CN = good.zav-mb.loc",
-          "cn": "good.zav-mb.loc",
-          "issuer": "CN = good.zav-mb.loc",
-          "issuer_cn": "good.zav-mb.loc",
+          "subject": "CN = good.hostname.loc",
+          "cn": "good.hostname.loc",
+          "issuer": "CN = good.hostname.loc",
+          "issuer_cn": "good.hostname.loc",
           "serial": "781D1B52B156905EA65A286680AC245F7818935A",
           "keyalg": "rsaEncryption",
           "keybits": 2048,
@@ -110,12 +110,12 @@
       }
     },
     {
-      "host": "db01.zav-mb.loc",
-      "hostname": "db01.zav-mb.loc",
+      "host": "db01.hostname.loc",
+      "hostname": "db01.hostname.loc",
       "reachable": true,
       "error": null,
       "facts": {
-        "hostname": "db01.zav-mb.loc",
+        "hostname": "db01.hostname.loc",
         "distro": "Red Hat Enterprise Linux 9.4 (Plow)",
         "openssl": "1"
       },
@@ -128,7 +128,7 @@
       }
     },
     {
-      "host": "app02.zav-mb.loc",
+      "host": "app02.hostname.loc",
       "reachable": false,
       "error": "Connection timed out",
       "facts": {},

@@ -45,21 +45,21 @@ pip install -r requirements.txt
 Scan the fleet, writing `cert_inventory.json` and `cert_report.xlsx`:
 
 ```
-python3 linux_certs.py scan -H hosts.txt -u sa.vko \
+python3 linux_certs.py scan -H hosts.txt -u local.user \
     --ask-ssh-pass --sudo-pass-same-as-ssh
 ```
 
 Warn earlier (flag anything inside 45 days) and probe listening TLS ports too:
 
 ```
-python3 linux_certs.py scan -H hosts.txt -u sa.vko \
+python3 linux_certs.py scan -H hosts.txt -u local.user \
     --ask-ssh-pass --sudo-pass-same-as-ssh --warn-days 45 --probe-ports
 ```
 
 Scan custom directories, including the trust store:
 
 ```
-python3 linux_certs.py scan -H hosts.txt -u sa.vko --ask-ssh-pass \
+python3 linux_certs.py scan -H hosts.txt -u local.user --ask-ssh-pass \
     --root /etc/pki/tls/certs --root /etc/pki/ca-trust/source/anchors
 ```
 
@@ -77,14 +77,14 @@ readable you can drop it with `--escalate none`.
 Password SSH plus password sudo, sharing one domain account:
 
 ```
-python3 linux_certs.py scan -H hosts.txt -u sa.vko \
+python3 linux_certs.py scan -H hosts.txt -u local.user \
     --ask-ssh-pass --sudo-pass-same-as-ssh
 ```
 
 Key-based auth:
 
 ```
-python3 linux_certs.py scan -H hosts.txt -u sa.vko -i ~/.ssh/id_ed25519
+python3 linux_certs.py scan -H hosts.txt -u local.user -i ~/.ssh/id_ed25519
 ```
 
 Passwords travel via stdin or the `SSHPASS` env var, never on the command line.

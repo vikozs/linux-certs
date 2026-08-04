@@ -93,13 +93,13 @@ def test_host_record_statuses_and_counts():
     assert rec["counts"]["expiring"] == 1
     assert rec["counts"]["weak"] == 1
     by_cn = {c["cn"]: c for c in rec["certs"]}
-    assert by_cn["expired.zav-mb.loc"]["status"] == "expired"
-    assert by_cn["expired.zav-mb.loc"]["days_left"] < 0
-    assert by_cn["expiring.zav-mb.loc"]["status"] == "expiring"
-    assert 0 <= by_cn["expiring.zav-mb.loc"]["days_left"] < 30
-    assert by_cn["good.zav-mb.loc"]["status"] == "valid"
-    assert by_cn["good.zav-mb.loc"]["days_left"] > 300
-    assert by_cn["weak.zav-mb.loc"]["weak"]  # 1024-bit RSA flagged
+    assert by_cn["expired.hostname.loc"]["status"] == "expired"
+    assert by_cn["expired.hostname.loc"]["days_left"] < 0
+    assert by_cn["expiring.hostname.loc"]["status"] == "expiring"
+    assert 0 <= by_cn["expiring.hostname.loc"]["days_left"] < 30
+    assert by_cn["good.hostname.loc"]["status"] == "valid"
+    assert by_cn["good.hostname.loc"]["days_left"] > 300
+    assert by_cn["weak.hostname.loc"]["weak"]  # 1024-bit RSA flagged
 
 
 def test_host_record_sorted_soonest_first():

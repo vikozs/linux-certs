@@ -5,8 +5,8 @@ openssl=1
 ===CERT===
 source=file
 path=/etc/nginx/server.crt
-subject=CN = expiring.zav-mb.loc
-issuer=CN = expiring.zav-mb.loc
+subject=CN = expiring.hostname.loc
+issuer=CN = expiring.hostname.loc
 serial=11DFC12CA7BF7F19CF89379D24630A77EC9C9C32
 notBefore=Apr 22 17:40:54 2026 GMT
 notAfter=Aug 12 17:40:54 2026 GMT
@@ -16,8 +16,8 @@ sigalg=sha256WithRSAEncryption
 ===CERT===
 source=file
 path=/etc/pki/tls/certs/good.crt
-subject=CN = good.zav-mb.loc
-issuer=CN = good.zav-mb.loc
+subject=CN = good.hostname.loc
+issuer=CN = good.hostname.loc
 serial=781D1B52B156905EA65A286680AC245F7818935A
 notBefore=Jul  1 17:40:54 2026 GMT
 notAfter=Sep  4 17:40:54 2027 GMT
@@ -27,8 +27,8 @@ sigalg=sha256WithRSAEncryption
 ===CERT===
 source=file
 path=/etc/pki/tls/certs/old.pem
-subject=CN = expired.zav-mb.loc
-issuer=CN = expired.zav-mb.loc
+subject=CN = expired.hostname.loc
+issuer=CN = expired.hostname.loc
 serial=601283CF93520295551CDF63B46BFFDFF0AD7116
 notBefore=Jul 26 17:40:54 2025 GMT
 notAfter=Jul 26 17:40:54 2026 GMT
@@ -38,8 +38,8 @@ sigalg=sha256WithRSAEncryption
 ===CERT===
 source=file
 path=/etc/pki/tls/certs/weak.crt
-subject=CN = weak.zav-mb.loc
-issuer=CN = weak.zav-mb.loc
+subject=CN = weak.hostname.loc
+issuer=CN = weak.hostname.loc
 serial=3E9B87CBE5C777033632085D4CDC6BDAA44CC368
 notBefore=Jul 21 17:41:47 2026 GMT
 notAfter=Feb 16 17:41:47 2027 GMT
