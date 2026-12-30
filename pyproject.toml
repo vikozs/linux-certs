@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "linux-certs"
-version = "1.0.0"
+version = "1.1.0"
 description = "Fleet-wide TLS/PKI certificate expiry scanner for RHEL 9. Finds certs, reports days-left and weak material. Report-only."
 readme = "README.md"
 requires-python = ">=3.9"
